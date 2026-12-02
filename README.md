@@ -25,8 +25,8 @@ to the Oracle server, `meadow` and `boids` CNAMEs to `askel-dev.github.io`.
 The covers show the meadow's share picture, nibblet's planned title screen (the wordmark over the
 morning scene, `?h=9.5&x=-90`, as in long-shot's `artifacts/brand-study/round-2-bobber.html`),
 Noctiluca's splash over the live flock, an in-engine forest capture from ingenium, and The Eye's
-login lockup (`assets/eye.svg`, its logo fixed to black). To add a project, copy an `.app` card
-and give it a colour of its own in `:root`.
+login lockup (`assets/eye.svg`, resting in a compact archive row beneath the 2×2 grid). To add a
+project, copy an `.app` card and give it a colour of its own in `:root`.
 
 The link preview is `og.jpg`, drawn from `tools/og.html` (the five covers, three over two). After changing a card,
 redraw it and bump the `?v=` on `og:image` and `twitter:image` in `index.html`:

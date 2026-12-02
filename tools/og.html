@@ -4,7 +4,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&text=THE%20EYE&display=swap" rel="stylesheet">
 <style>
   html, body { margin: 0; }
   body { width: 1200px; height: 630px; background: #f3f1ec; position: relative; overflow: hidden; }
@@ -17,9 +17,14 @@
   .cover { position: relative; overflow: hidden; border-radius: 14px; container-type: inline-size; }
   .cover > img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
-  .cover.eye { display: grid; place-items: center; background: #e8e8e8; }
+  .cover.eye { display: grid; place-items: center; background: #ebe9e4; }
   .lockup { display: flex; align-items: center; gap: 3.5cqw; color: #1a1a1a; font: 400 7cqw/1 Cinzel, Georgia, serif; letter-spacing: .1em; }
   .lockup img { width: 23cqw; height: auto; }
+  .cover.noctiluca { background: linear-gradient(#0b1325, #050912); }
+  .cover.noctiluca > img {
+    object-fit: contain;
+    mask-image: linear-gradient(transparent, #000 12%, #000 88%, transparent);
+  }
 
   .badge {
     position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
@@ -34,11 +39,11 @@
 </head>
 <body>
 <div class="grid">
-  <div class="cover"><img src="../assets/nibblet.jpg" alt=""></div>
-  <div class="cover eye"><div class="lockup">THE<img src="../assets/eye.svg" alt="">EYE</div></div>
   <div class="cover"><img src="../assets/ingenium.jpg" alt=""></div>
+  <div class="cover eye"><div class="lockup">THE<img src="../assets/eye.svg" alt="">EYE</div></div>
+  <div class="cover noctiluca"><img src="../assets/noctiluca.jpg" alt=""></div>
   <div class="cover"><img src="../assets/meadow.jpg" alt=""></div>
-  <div class="cover"><img src="../assets/noctiluca.jpg" alt=""></div>
+  <div class="cover"><img src="../assets/nibblet.jpg" alt=""></div>
 </div>
 <div class="badge">
   <span class="dots"><i style="background:#e4473a"></i><i style="background:#d9a441"></i><i style="background:#4fb6e0"></i><i style="background:#3f8a64"></i><i style="background:#c67139"></i></span>cryptoler

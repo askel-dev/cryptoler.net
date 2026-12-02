@@ -18,13 +18,13 @@
 <meta property="og:title" content="cryptoler: browser games, simulations &amp; graphics">
 <meta property="og:description" content="Browser games, simulations, and graphics projects by indie developer Axel Jönsson, including nibblet, Nobody's Meadow, Noctiluca, and ingenium.">
 <meta property="og:url" content="https://www.cryptoler.net/">
-<meta property="og:image" content="https://www.cryptoler.net/og.jpg?v=6">
+<meta property="og:image" content="https://www.cryptoler.net/og.jpg?v=7">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Project covers for nibblet, Nobody's Meadow, Noctiluca, ingenium, and The Eye around the cryptoler wordmark">
+<meta property="og:image:alt" content="Project covers for ingenium, The Eye, Noctiluca, Nobody's Meadow, and nibblet around the cryptoler wordmark">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.cryptoler.net/og.jpg?v=6">
+<meta name="twitter:image" content="https://www.cryptoler.net/og.jpg?v=7">
 <!-- What search engines and AI answers read about the site: who makes it, and each card as a project.
      Keep the projects in the order and words of the cards below (and llms.txt). -->
 <script type="application/ld+json">
@@ -70,7 +70,7 @@
               "name": "nibblet",
               "url": "https://nibblet.io/",
               "image": "https://www.cryptoler.net/assets/nibblet.jpg",
-              "description": "A cozy pixel-art fishing game in the browser. Cast from the dock, fight what bites, sell your catch at Biscuit's and fill your journal.",
+              "description": "Cozy pixel-art fishing in the browser. Cast from the dock, fight what bites, and fill your journal.",
               "genre": ["Fishing", "Cozy"],
               "gamePlatform": "Web browser",
               "applicationCategory": "GameApplication",
@@ -88,7 +88,7 @@
               "url": "https://github.com/askel-dev/ingenium",
               "codeRepository": "https://github.com/askel-dev/ingenium",
               "image": "https://www.cryptoler.net/assets/ingenium.jpg",
-              "description": "A GPU-driven forest renderer in Rust and wgpu: a procedural valley with dense forests, shifting sunlight and volumetric clouds.",
+              "description": "A GPU-driven forest renderer in Rust and wgpu, with shifting sunlight and volumetric clouds.",
               "programmingLanguage": ["Rust", "WGSL"],
               "author": { "@id": "https://www.cryptoler.net/#axel" }
             }
@@ -101,7 +101,7 @@
               "name": "Noctiluca",
               "url": "https://boids.cryptoler.net/",
               "image": "https://www.cryptoler.net/assets/noctiluca.jpg",
-              "description": "An ambient boids simulation in JavaScript: bioluminescent organisms flock through dark water and make sound as they move.",
+              "description": "Bioluminescent boids flocking through dark water in JavaScript, making sound as they move.",
               "applicationCategory": "EntertainmentApplication",
               "operatingSystem": "Any",
               "isAccessibleForFree": true,
@@ -112,12 +112,16 @@
             "@type": "ListItem",
             "position": 4,
             "item": {
-              "@type": "WebApplication",
-              "name": "The Eye",
-              "url": "https://eye.cryptoler.net/",
-              "description": "A realtime chat for close friends, closed on October 23, 2026. Its public channel is archived.",
-              "applicationCategory": "CommunicationApplication",
+              "@type": "VideoGame",
+              "name": "Nobody's Meadow",
+              "url": "https://meadow.cryptoler.net/",
+              "image": "https://www.cryptoler.net/assets/meadow.jpg",
+              "description": "A cozy survival cooking game in the browser. Forage by day and cook by firelight.",
+              "genre": ["Cooking", "Survival"],
+              "gamePlatform": "Web browser",
+              "applicationCategory": "GameApplication",
               "operatingSystem": "Any",
+              "isAccessibleForFree": true,
               "author": { "@id": "https://www.cryptoler.net/#axel" }
             }
           },
@@ -125,16 +129,12 @@
             "@type": "ListItem",
             "position": 5,
             "item": {
-              "@type": "VideoGame",
-              "name": "Nobody's Meadow",
-              "url": "https://meadow.cryptoler.net/",
-              "image": "https://www.cryptoler.net/assets/meadow.jpg",
-              "description": "A survival cooking game in the browser. Forage by day and cook by firelight.",
-              "genre": ["Cooking", "Survival"],
-              "gamePlatform": "Web browser",
-              "applicationCategory": "GameApplication",
+              "@type": "WebApplication",
+              "name": "The Eye",
+              "url": "https://eye.cryptoler.net/",
+              "description": "Realtime chat for close friends. It said its last goodbye on October 23, 2026; its public channel is archived.",
+              "applicationCategory": "CommunicationApplication",
               "operatingSystem": "Any",
-              "isAccessibleForFree": true,
               "author": { "@id": "https://www.cryptoler.net/#axel" }
             }
           }
@@ -146,14 +146,18 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400&text=THE%20EYE&display=swap" rel="stylesheet">
 <style>
   :root {
+    color-scheme: light dark;
     --bg: #f3f1ec;
     --card: #fbfaf7;
     --line: #e2ded5;
     --text: #1d1c1a;
     --muted: #6b675f;
+    --eye-bg: #ebe9e4;
+    --eye-fg: #1a1a1a;
+    --eye-filter: none;
     --shadow: 0 1px 2px rgba(29, 28, 26, .05), 0 10px 28px -14px rgba(29, 28, 26, .2);
     --lift: 0 2px 4px rgba(29, 28, 26, .06), 0 20px 44px -18px rgba(29, 28, 26, .32);
     --meadow: #4f7d39;
@@ -170,6 +174,9 @@
       --line: #2d2b27;
       --text: #ece8df;
       --muted: #9a958b;
+      --eye-bg: #171614;
+      --eye-fg: #e5e0d5;
+      --eye-filter: invert(.9) sepia(.06);
       --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 28px -14px rgba(0, 0, 0, .7);
       --lift: 0 2px 4px rgba(0, 0, 0, .35), 0 20px 44px -18px rgba(0, 0, 0, .85);
       --meadow: #9cc77e;
@@ -268,20 +275,49 @@
   .cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
   /* The Eye: the login lockup (sized on the inner box, since cqw on the container itself would measure the page) */
-  .cover.eye { display: grid; place-items: center; background: #e8e8e8; }
+  .cover.eye { display: grid; place-items: center; background: var(--eye-bg); }
   .lockup {
     display: flex;
     align-items: center;
     gap: 3.5cqw;
-    color: #1a1a1a;
+    color: var(--eye-fg);
     font: 400 7cqw/1 Cinzel, Georgia, serif;
     letter-spacing: .1em;
   }
-  .lockup img { width: 23cqw; height: auto; }
+  .lockup img { width: 23cqw; height: auto; filter: var(--eye-filter); }
+
+  /* Archived projects sit in a compact full-width row beneath the 2x2 grid. */
+  .app.archive {
+    grid-column: 1 / -1;
+    flex-direction: row;
+  }
+  .app.archive .cover {
+    width: 240px;
+    flex-shrink: 0;
+    aspect-ratio: auto;
+    min-height: 118px;
+    border-bottom: 0;
+    border-right: 1px solid var(--line);
+  }
+  .app.archive .lockup { font-size: 7.5cqw; }
+  .app.archive .lockup img { width: 25cqw; }
+  @media (max-width: 640px) {
+    .app.archive { flex-direction: column; }
+    .app.archive .cover {
+      width: auto;
+      min-height: 0;
+      aspect-ratio: 16 / 5;
+      border-right: 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .app.archive .lockup { font-size: 6cqw; }
+    .app.archive .lockup img { width: 19cqw; }
+  }
 
   footer { display: flex; gap: 10px; font-size: 13px; color: var(--muted); }
-  footer a { color: inherit; text-underline-offset: 3px; }
+  footer a { color: inherit; text-underline-offset: 3px; border-radius: 3px; }
   footer a:hover { color: var(--text); }
+  footer a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
 
   @media (prefers-reduced-motion: reduce) {
     .app, .url::after { transition: none; }
@@ -298,19 +334,19 @@
 
 <main>
   <a class="app nibblet" href="https://nibblet.io">
-    <div class="cover"><img src="assets/nibblet.jpg" alt="" width="1280" height="672"></div>
+    <div class="cover"><img src="assets/nibblet.jpg" alt="" width="1280" height="672" fetchpriority="high"></div>
     <div class="about">
       <div class="top"><h2>nibblet</h2><span class="tag">Fishing game</span></div>
-      <p>cozy pixel-art fishing game</p>
+      <p>Cozy pixel-art fishing in the browser. Cast from the dock, fight what bites, and fill your journal.</p>
       <span class="url">nibblet.io</span>
     </div>
   </a>
 
   <a class="app ingenium" href="https://github.com/askel-dev/ingenium">
-    <div class="cover"><img src="assets/ingenium.jpg" alt="" width="1280" height="672" loading="lazy"></div>
+    <div class="cover"><img src="assets/ingenium.jpg" alt="" width="1280" height="672" fetchpriority="high"></div>
     <div class="about">
-      <div class="top"><h2>ingenium</h2><span class="tag">Forest renderer</span></div>
-      <p>A GPU-driven forest renderer in Rust and wgpu.</p>
+      <div class="top"><h2>ingenium</h2><span class="tag">Rust · wgpu</span></div>
+      <p>A GPU-driven forest renderer in Rust and wgpu, with shifting sunlight and volumetric clouds.</p>
       <span class="url">github.com/askel-dev/ingenium</span>
     </div>
   </a>
@@ -319,17 +355,8 @@
     <div class="cover"><img src="assets/noctiluca.jpg" alt="" width="800" height="420"></div>
     <div class="about">
       <div class="top"><h2>Noctiluca</h2><span class="tag">Ambient · sound</span></div>
-      <p>An ambient boids simulation in JavaScript.</p>
+      <p>Bioluminescent boids flocking through dark water in JavaScript, making sound as they move.</p>
       <span class="url">boids.cryptoler.net</span>
-    </div>
-  </a>
-
-  <a class="app eye" href="https://eye.cryptoler.net">
-    <div class="cover eye" aria-hidden="true"><div class="lockup">THE<img src="assets/eye.svg" alt="" width="220" height="150">EYE</div></div>
-    <div class="about">
-      <div class="top"><h2>The Eye</h2><span class="tag">Chat · closed</span></div>
-      <p>Realtime chat for close friends. It said its last goodbye on October 23, 2026, after a lot of good conversations.</p>
-      <span class="url">eye.cryptoler.net</span>
     </div>
   </a>
 
@@ -337,8 +364,17 @@
     <div class="cover"><img src="assets/meadow.jpg" alt="" width="800" height="420"></div>
     <div class="about">
       <div class="top"><h2>Nobody's Meadow</h2><span class="tag">Cooking game</span></div>
-      <p>Survival cooking game</p>
+      <p>A cozy survival cooking game in the browser. Forage by day and cook by firelight.</p>
       <span class="url">meadow.cryptoler.net</span>
+    </div>
+  </a>
+
+  <a class="app archive eye" href="https://eye.cryptoler.net">
+    <div class="cover eye" aria-hidden="true"><div class="lockup">THE<img src="assets/eye.svg" alt="" width="220" height="150" loading="lazy">EYE</div></div>
+    <div class="about">
+      <div class="top"><h2>The Eye</h2><span class="tag">Chat · archived</span></div>
+      <p>Realtime chat for close friends. It said its last goodbye on October 23, 2026, after a lot of good conversations.</p>
+      <span class="url">eye.cryptoler.net</span>
     </div>
   </a>
 </main>
